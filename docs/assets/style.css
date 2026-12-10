@@ -1,0 +1,183 @@
+/* SisGS Tech – site institucional
+   Cores: grafite #2C2C2A, amarelo #EF9F27, amarelo-escuro #BA7517, areia #F1EFE8 */
+@font-face{font-family:Inter;src:url(../fonts/inter-regular.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(../fonts/inter-medium.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(../fonts/inter-semibold.woff) format("woff");font-weight:600;font-display:swap}
+
+:root{--g:#2C2C2A;--g2:#232321;--a:#EF9F27;--ae:#BA7517;--ar:#F1EFE8;--t2:#5F5E5A;--t3:#6B6A65;--cl:#D3D1C7;--cm:#B4B2A9;--bd:#E4E1D8;--ln:#EEECE5;--max:1180px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--g);background:#fff;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+svg{display:block}
+:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:20px;padding-right:20px}
+.secao{padding-top:clamp(64px,9vw,104px);padding-bottom:clamp(64px,9vw,104px)}
+.escuro{background:var(--g);color:#fff}
+.areia{background:var(--ar)}
+.amarelo{color:var(--a)}
+
+/* Marcador de dado pendente (some quando o dado real entrar) */
+.pendente{background:#FFF3C4;color:#6B4A00;border:1px dashed #BA7517;border-radius:6px;padding:1px 6px;font-weight:500}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;border-radius:999px;font-weight:600;font-size:16px;padding:15px 26px;min-height:48px}
+.btn-a{background:var(--a);color:var(--g)}
+.btn-a:hover{background:#F5B04A}
+.btn-o{border:1px solid rgba(255,255,255,.3);color:#fff;font-weight:500}
+.btn-o:hover{border-color:#fff}
+.btn-g{background:var(--g);color:#fff}
+.btn-g:hover{background:#3A3A37}
+
+/* Cabeçalho */
+.topo{position:sticky;top:0;z-index:20;background:var(--g);border-bottom:1px solid rgba(255,255,255,.08)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-size:19px;font-weight:500;white-space:nowrap}
+.marca span{color:var(--a);font-weight:400}
+.menu{display:flex;align-items:center;gap:28px;font-size:15px;color:var(--cl)}
+.menu a{text-decoration:none}
+.menu a:hover{color:#fff}
+.topo .btn{padding:10px 18px;font-size:14px;min-height:42px}
+
+/* Topo da página */
+.hero{position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:48px;align-items:center;padding-top:clamp(40px,7vw,80px);padding-bottom:clamp(56px,9vw,96px)}
+.hero h1{font-size:clamp(38px,5.4vw,68px);line-height:1.02;font-weight:600;letter-spacing:-.035em}
+.hero .sub{margin-top:24px;max-width:540px;font-size:clamp(17px,1.6vw,19px);line-height:1.6;color:var(--cl)}
+.acoes{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap}
+.selos{margin:36px 0 0;padding:0;list-style:none;display:flex;gap:10px 22px;flex-wrap:wrap;font-size:14px;color:var(--cm)}
+.selos li{display:flex;align-items:center;gap:8px}
+.slogan{margin-top:14px;font-size:14px;color:var(--cm)}
+
+/* Telas de exemplo (desenhadas em HTML, dados fictícios) */
+.tela{background:#fff;color:var(--g);border:1px solid var(--bd);border-radius:16px;overflow:hidden;min-width:0}
+.tela .barra{display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:1px solid var(--ln);background:#FAFAF7}
+.tela .barra i{width:8px;height:8px;border-radius:50%;background:var(--bd)}
+.tela .barra b{margin-left:8px;font-size:11px;font-weight:400;color:var(--t3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tela .corpo{padding:16px}
+.mini{font-size:12px;color:var(--t3)}
+.tt{margin:2px 0 12px;font-size:17px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.kpi{background:#F6F5F1;border-radius:10px;padding:9px 11px}
+.kpi small{display:block;font-size:11px;color:var(--t3)}
+.kpi strong{display:block;margin-top:2px;font-size:20px;font-weight:600}
+.linha{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #F3F1EC;font-size:13px}
+.linha:last-child{border-bottom:0}
+.linha .n{width:36px;flex-shrink:0;color:var(--t3)}
+.linha .c{flex:1;min-width:0}
+.linha .c b{display:block;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.linha .c small{display:block;font-size:11px;color:var(--t3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip{padding:3px 9px;border-radius:999px;font-size:11px;font-weight:500;white-space:nowrap;flex-shrink:0}
+.chip-ag{background:var(--ar);color:var(--g)}
+.chip-and{background:#FCEBD0;color:#7A4A0C}
+.chip-ok{background:#E3F0E5;color:#2F6B3A}
+.chip-al{background:#FBE3E0;color:#8A2D22}
+.bt-tela{display:inline-block;margin-top:12px;background:var(--g);color:#fff;border-radius:8px;padding:7px 12px;font-size:12px;font-weight:500}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{font-weight:500;font-size:11px;color:var(--t3);text-align:left;padding:6px;border-bottom:1px solid var(--ln)}
+td{padding:8px 6px;border-bottom:1px solid #F3F1EC;color:var(--t2)}
+td:first-child{color:var(--g)}
+th:not(:first-child),td:not(:first-child){text-align:center}
+td:last-child{font-weight:600;color:var(--g)}
+.kanban{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.col{background:#F8F7F3;border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:6px}
+.col>p{margin:0 2px;font-size:11px;font-weight:500;color:var(--t2)}
+.pedido{background:#fff;border:1px solid var(--ln);border-radius:8px;padding:8px}
+.pedido small{display:block;font-size:10px;color:var(--t3)}
+.pedido b{display:block;margin-top:2px;font-size:12px;font-weight:500;line-height:1.3}
+
+/* Celular desenhado */
+.cel{max-width:250px;margin:0 auto;background:#fff;color:var(--g);border:7px solid #1B1B19;border-radius:28px;padding:12px}
+.cel .alto{width:50px;height:5px;border-radius:999px;background:var(--ln);margin:0 auto 10px}
+.os-cel{border:1px solid var(--ln);border-radius:12px;padding:10px;margin-top:8px;font-size:12px}
+.os-cel b{display:block;margin-top:2px;font-weight:500}
+.os-cel .bt-tela{display:block;text-align:center;margin-top:8px}
+
+/* Arte do topo */
+.arte{position:relative}
+
+.arte>.tela{box-shadow:0 30px 60px rgba(0,0,0,.35)}
+
+/* Títulos de seção */
+.rotulo{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--ae)}
+.rotulo::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--a)}
+.escuro .rotulo{color:var(--a)}
+.tit-secao{margin-top:10px;max-width:760px;font-size:clamp(30px,4.2vw,50px);line-height:1.08;font-weight:600;letter-spacing:-.03em}
+.intro{margin-top:16px;max-width:640px;font-size:18px;line-height:1.6;color:var(--t2)}
+
+/* Soluções */
+.solucao{margin-top:clamp(48px,7vw,80px);background:var(--ar);border-radius:28px;padding:clamp(22px,4vw,48px)}
+.sol-cab{display:grid;grid-template-columns:1fr;gap:20px 48px}
+.sol-nome{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--t3)}
+.sol-nome strong{color:var(--g);font-size:15px;font-weight:600}
+.sol-tit{margin:8px 0 0;font-size:clamp(24px,2.8vw,34px);line-height:1.15;font-weight:600;letter-spacing:-.02em}
+.lista{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.5;color:#45443F}
+.lista li{display:flex;gap:10px}
+.lista li::before{content:"";flex-shrink:0;width:20px;height:20px;margin-top:2px;border-radius:50%;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%23EF9F27' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+/* Galeria: no celular, rola para o lado; no computador, lado a lado */
+.telas{margin-top:32px;display:grid;grid-auto-flow:column;grid-auto-columns:86%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;align-items:start}
+.telas>figure{margin:0;scroll-snap-align:start;min-width:0}
+.telas figcaption{margin-top:10px;font-size:14px;color:var(--t2)}
+.dica-rolar{margin-top:6px;font-size:13px;color:var(--t3)}
+.nota-ficticia{margin-top:20px;font-size:13px;color:var(--t3);text-align:center}
+
+/* Por que me escolher */
+.motivos{margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px}
+.motivo{border:1px solid var(--bd);border-radius:22px;padding:28px}
+.motivo .ic{width:44px;height:44px;border-radius:50%;background:var(--g);display:flex;align-items:center;justify-content:center}
+.motivo h3{margin:18px 0 8px;font-size:20px;font-weight:600}
+.motivo p{font-size:16px;line-height:1.6;color:var(--t2)}
+
+/* Como funciona */
+.passos{margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:36px}
+.passo{border-top:2px solid var(--g);padding-top:22px}
+.passo .num{font-size:clamp(40px,4.6vw,56px);line-height:1;font-weight:600;color:var(--ae);letter-spacing:-.04em}
+.passo h3{margin:18px 0 8px;font-size:21px;font-weight:600}
+.passo p{font-size:16px;line-height:1.6;color:var(--t2)}
+
+/* Sobre */
+.sobre{display:grid;grid-template-columns:1fr;gap:32px;align-items:center}
+.sobre p{margin-top:16px;font-size:17px;line-height:1.7;color:var(--t2);max-width:640px}
+.sobre .simbolo{width:min(260px,60%);margin:0 auto}
+
+/* Contato */
+.contato{text-align:center}
+.contato h2{font-size:clamp(34px,5vw,62px);line-height:1.05;font-weight:600;letter-spacing:-.035em}
+.contato .txt{margin:20px auto 0;max-width:560px;font-size:18px;line-height:1.6;color:var(--cl)}
+.contato .acoes{justify-content:center;margin-top:36px}
+.contato .dados{margin-top:22px;font-size:15px;color:var(--cm)}
+
+/* Rodapé */
+.rodape{background:var(--g2);color:var(--cm);font-size:14px}
+.rodape .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px 24px;flex-wrap:wrap;padding-top:26px;padding-bottom:26px}
+.rodape b{color:#fff;font-weight:500}
+.rodape nav{display:flex;gap:20px;flex-wrap:wrap}
+.rodape nav a{text-decoration:none}
+.rodape nav a:hover{color:#fff}
+
+/* Área do cliente */
+.sistemas{margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px}
+.sistema{display:block;text-decoration:none;border:1px solid var(--bd);border-radius:22px;padding:28px;background:#fff}
+.sistema:hover{border-color:var(--g)}
+.sistema h2{font-size:22px;font-weight:600}
+.sistema p{margin-top:6px;color:var(--t2)}
+.sistema .ir{display:inline-block;margin-top:18px;font-weight:600;color:var(--ae)}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Celular */
+@media (max-width:899px){
+  .menu .so-pc{display:none}
+
+}
+/* Computador */
+@media (min-width:900px){
+  .hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+  .arte{padding-left:40px}
+  .sol-cab{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end}
+  .telas{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;padding-bottom:0}
+  .telas.duas{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dica-rolar{display:none}
+  .sobre{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+}

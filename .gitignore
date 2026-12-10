@@ -1,0 +1,4 @@
+# Só a pasta docs/ (o site) vai para o GitHub. O resto fica só no computador.
+/*
+!/docs/
+!/.gitignore
