@@ -34,11 +34,21 @@
       SisGS <span>Tech</span>
     </a>
     <nav class="menu" aria-label="Menu principal">
-      <a class="so-pc" href="#solucoes">Soluções</a>
-      <a class="so-pc" href="#por-que">Por que a SisGS Tech</a>
-      <a class="so-pc" href="#contato">Contato</a>
+      <a href="#solucoes">Soluções</a>
+      <a href="#por-que">Por que a SisGS Tech</a>
+      <a href="#contato">Contato</a>
       <a href="area-do-cliente.html">Área do cliente</a>
     </nav>
+    <details class="sand">
+      <summary aria-label="Abrir menu"><span></span><span></span><span></span></summary>
+      <nav class="sand-menu" aria-label="Menu principal (celular)">
+        <a href="#solucoes">Soluções</a>
+        <a href="#por-que">Por que a SisGS Tech</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#contato">Contato</a>
+        <a href="area-do-cliente.html">Área do cliente</a>
+      </nav>
+    </details>
   </div>
 </header>
 
@@ -325,5 +335,9 @@
   </div>
 </footer>
 
+<script>
+/* Fecha o menu sanduíche ao tocar num link (opcional: sem isto o menu funciona, só não fecha sozinho) */
+document.querySelectorAll('.sand-menu a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').open=false})});
+</script>
 </body>
 </html>
